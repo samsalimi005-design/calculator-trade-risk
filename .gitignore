@@ -4,3 +4,5 @@ calculate_risk
 *.dSYM/
 .DS_Store
 .vscode/
+number.txt
+project.c
